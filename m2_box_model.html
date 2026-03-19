@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model Demonstration</title>
+    <style>
+        .content-box{
+            width: 300px;
+            height: 200px;
+            padding: 20px;
+            border: 5px solid blue;
+            background-color: lightblue;
+            box-sizing: content-box;
+        }
+        .border-box{
+            width: 300px;
+            height: 200px;
+            padding: 20px;
+            border: 5px solid blue;
+            background-color: lightblue;
+            box-sizing: border-box;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="content-box">
+        <h3>Content Box</h3>
+        <p>content-box is the default CSS box-sizing value, defining an element's width/height based only on its content, excluding padding and borders. Under this model, padding and borders are added outside the defined size, making the element larger than its specified dimensions. </p>
+    </div>    
+<br><br>
+    <div class="border-box">
+        <h3>Border Box</h3>
+        <p>In HTML/CSS, border-box is a value for the box-sizing property that defines how an element's total width and height are calculated. </p>
+    </div>    
+</body>
+</html>
